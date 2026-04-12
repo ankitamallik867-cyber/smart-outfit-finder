@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - WearWise</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">WearWise</div>
+  <button class="login-btn" onclick="logout()">Logout</button>
+</header>
+
+<section class="dashboard">
+
+  <!-- HEADER -->
+  <div class="dash-header">
+    <h1>Explore Outfits 👕</h1>
+    <p>Discover styles, trends & suggestions</p>
+  </div>
+
+  <!-- FILTER -->
+  <div class="filters-card">
+    <select id="occasion">
+      <option value="">Occasion</option>
+      <option>Casual</option>
+      <option>Formal</option>
+      <option>Party</option>
+    </select>
+
+    <select id="weather">
+      <option value="">Weather</option>
+      <option>Hot</option>
+      <option>Cold</option>
+      <option>Rainy</option>
+    </select>
+
+    <button class="main-btn" onclick="generateOutfit()">Generate</button>
+  </div>
+
+  <!-- MAIN GRID -->
+  <div class="card-container">
+
+    <!-- CARDS -->
+    <div class="image-card"><img src="/assets/stylish-asian-woman-dark-suit-posing-beige-wall.jpg"><div class="overlay">Casual</div></div>
+    <div class="image-card"><img src="/assets/pexels-karol-stolarski-441780-6522122.jpg"><div class="overlay">Formal</div></div>
+    <div class="image-card"><img src="/assets/pexels-godisable-jacob-226636-794062.jpg"><div class="overlay">Party</div></div>
+    <div class="image-card"><img src="/assets/stylish-asian-woman-dark-suit-posing-beige-wall.jpg">Street</div></div>
+    <div class="image-card"><img src="/assets/full-length-portrait-girl-dressed-summer-hat.jpg"><div class="overlay">Street</div></div>
+    <div class="image-card"><img src="/assets/pexels-jannet-corgi-370000-995978.jpg"><div class="overlay">Street</div></div>
+    <div class="image-card"><img src="/assets/pexels-philboakye-1813947.jpg"><div class="overlay">Street</div></div>
+    <div class="image-card"><img src="/assets/pexels-ngqah83-902030.jpg"><div class="overlay">Street</div></div>
+    <div class="image-card"><img src="/assets/vivek-sZZoXZsVeJg-unsplash.jpg"><div class="overlay">Street</div></div>
+    <div class="image-card"><img src="/assets/full-length-portrait-girl-dressed-summer-hat.jpg"><div class="overlay">Street</div></div>
+
+  </div>
+
+  <!-- TRENDING -->
+  <div class="section">
+    <h2>🔥 Trending</h2>
+    <div class="scroll-row">
+      <div class="image-card"><img src="/assets/vivek-sZZoXZsVeJg-unsplash.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-godisable-jacob-226636-794062.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-jannet-corgi-370000-995978.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-viscoseillusion-3185202.jpg"></div>
+      <div class="image-card"><img src="/assets/stylish-asian-woman-dark-suit-posing-beige-wall.jpg"></div>
+      <div class="image-card"><img src="/assets/young-woman-business-suit-wearing-hat.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-th-c-le-h-u-605106-1390602.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-ngqah83-902030.jpg"></div>
+      <div class="image-card"><img src="/assets/vivek-sZZoXZsVeJg-unsplash.jpg"></div>
+      <div class="image-card"><img src="/assets/full-length-portrait-girl-dressed-summer-hat.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-philboakye-1813947.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-jannet-corgi-370000-995978.jpg"></div>
+    </div>
+  </div>
+
+  <!-- SUGGESTIONS -->
+  <div class="section">
+    <h2>✨ Suggestions For You</h2>
+    <div class="scroll-row">
+        <div class="image-card"><img src="/assets/pexels-aksioart-1926769.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-cottonbro-4937228.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-godisable-jacob-226636-794062.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-ian-panelo-3670382.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-jannet-corgi-370000-995978.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-moose-photos-170195-1036623.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-viscoseillusion-3185202.jpg"></div>
+      <div class="image-card"><img src="/assets/young-woman-business-suit-wearing-hat.jpg"></div>
+      <div class="image-card"><img src="/assets/pexels-cottonbro-4727484.jpg"></div>
+    </div>
+  </div>
+
+  <!-- CATEGORY STRIP -->
+  <div class="section">
+    <h2>Categories</h2>
+    <div class="category-row">
+      <div class="category-card">Casual</div>
+      <div class="category-card">Formal</div>
+      <div class="category-card">Party</div>
+      <div class="category-card">Streetwear</div>
+      <div class="category-card">Luxury</div>
+      <div class="category-card">label</div>
+      <div class="category-card">attire</div>
+      <div class="category-card">simple</div>
+      <div class="category-card">cnematic</div>
+      <div class="category-card">classy</div>
+      <div class="category-card">smart</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <div>
+      <h3>WearWise</h3>
+      <p>Smart AI outfit finder for modern lifestyle.</p>
+    </div>
+
+    <div>
+      <h4>Explore</h4>
+      <p>Home</p>
+      <p>Dashboard</p>
+      <p>Trends</p>
+      <p>Categories</p>
+    </div>
+
+    <div>
+      <h4>Resources</h4>
+      <p>Blog</p>
+      <p>Style Tips</p>
+      <p>Guides</p>
+      <p>Support</p>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <p>About</p>
+      <p>Careers</p>
+      <p>Contact</p>
+      <p>Privacy Policy</p>
+    </div>
+
+  </div>
+
+  <p class="copyright">© 2026 WearWise. All rights reserved.</p>
+
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
